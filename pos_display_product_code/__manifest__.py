@@ -28,7 +28,7 @@
     ],
     "assets": {},
 
-    "images": ["static/description/banner.gif"],
+    "images": ["static/description/banner.png"],
     "qweb": [],
     "live_test_url": "",
 
